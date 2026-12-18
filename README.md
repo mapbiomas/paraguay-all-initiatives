@@ -29,6 +29,7 @@ Repositories dedicated to the generation of thematic collections for land use an
 ### 🔎 Cross-cutting Themes
 
 Repositories focused on transversal themes and integrated analytical components across MapBiomas Paraguay products.
+> 🚧 Coming soon.
 
 ### 🛰️ Mosaics
 
