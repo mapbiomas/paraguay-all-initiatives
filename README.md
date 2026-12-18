@@ -1,6 +1,6 @@
 <img width="455" height="130" alt="paraguay-en-horizontal" src="https://github.com/user-attachments/assets/b7b5fc0e-e944-4c58-8aa3-f64c4552be78">
 
-# PY Paraguay — Official GitHub Repositories 🌎
+# Mapbiomas Paraguay — Official GitHub Repositories 🌎
 
 **English** | [Español](./README-ES.md)
 
