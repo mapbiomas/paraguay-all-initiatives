@@ -20,15 +20,16 @@ Repositorios dedicados a la generación de colecciones temáticas de uso y cober
 
 | Repositorio | Descripción |
 |------------|-------------|
-| [**paraguay-coverage**](https://github.com/benitezrcamilo/paraguay-coverage) | 🗺️ Colección 3 |
-| [**paraguay-fire**](https://github.com/benitezrcamilo/paraguay-fire) | 🔥 Colección 2 |
-| [**paraguay-water**](https://github.com/benitezrcamilo/paraguay-water) | 💧 Colección 1 |
+| [**paraguay-coverage**](https://github.com/mapbiomas/paraguay-coverage) | 🗺️ Colección 3 |
+| [**paraguay-fire**](https://github.com/mapbiomas/paraguay-fire) | 🔥 Colección 2 |
+| [**paraguay-water**](https://github.com/mapbiomas/paraguay-water) | 💧 Colección 1 |
 
 ---
 
 ### 🔎 Temas transversales
 
 Repositorios enfocados en temas transversales y componentes analíticos integrados a través de los productos de MapBiomas Paraguay.
+> 🚧 Próximamente.
 
 ### 🛰️ Mosaicos
 
