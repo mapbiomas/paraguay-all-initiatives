@@ -21,8 +21,8 @@ Repositories dedicated to the generation of thematic collections for land use an
 | Repository | Description |
 |------------|-------------|
 | [**paraguay-coverage**](https://github.com/benitezrcamilo/paraguay-coverage) | 🗺️ Collection 3 |
-| [**paraguay-fire**](https://github.com/benitezrcamilo/paraguay-fire) | 🔥 Collection 2 |
-| [**paraguay-water**](https://github.com/benitezrcamilo/paraguay-water) | 💧 Collection 1 |
+| [**paraguay-fire**](https://github.com/mapbiomas/paraguay-fire) | 🔥 Collection 2 |
+| [**paraguay-water**](https://github.com/mapbiomas/paraguay-water) | 💧 Collection 1 |
 
 ---
 
